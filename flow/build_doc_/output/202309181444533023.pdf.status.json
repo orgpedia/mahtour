@@ -6,7 +6,7 @@
     "sha256": "b87e612eb77b53419d9c25c614ea98a263999130ebb38fd4ba3c2ca2e0585402"
   },
   "state": {
-    "last_revision": 19,
+    "last_revision": 31,
     "edits_file": "202309181444533023.pdf.edits.yml",
     "edits_hash": "",
     "steps": {},
@@ -19,31 +19,36 @@
       "budget_ocr": "f17a5d7b9ea7ef95 e2f1e976510d022c 1",
       "gcv_page": "- - 0",
       "words": "4f3ad8ffe78579a3 48ab7c9ce8f84df0 1",
-      "text_check": "5fcbcfccdf1eb64d b31ec4b65f7a2df8 1",
-      "shapes": "- - 1",
-      "lines": "c6fc4bb806e3c74d 6f7b1a70e6e0afc2 1",
-      "layout": "cb5196249c3185ed 0cb9164e0a4c3b77 1",
-      "tables": "457adef361ec1f6c 933e9c4f50306370 1",
-      "table_check": "b3128149faf41bca 00c3e2948fe7a6ee 1",
-      "split": "ba35e8ea5c49778a 79e3542ddc488cb5 1",
-      "roles": "a09026cd15572b15 247f694d9925b574 1",
-      "lists": "a574b467703cf48f 61906c2706e73d93 1",
-      "role_check": "71f074e96a6dee2e 786f1e076548ff7e 1",
-      "block_check": "60f46edafc14ec77 ecfe733da99be6ee 1",
-      "values": "e87e3456c218608d 0774c8f55b5c679f 1",
-      "issues_report": "- - 1",
-      "repeats_report": "- - 1",
-      "tables_report": "- - 1"
+      "text_check": "c75afc452fa2c602 6b750c7d6bc0960d 1",
+      "shapes": "6122214ce2ec504d 8913fb3cf0c1b256 1",
+      "lines": "09050d3e6e035ac2 3de71eb6df9f7b66 1",
+      "layout": "b77c6d3610db3830 54ab5476db12ab66 1",
+      "tables": "e5fb9d7fbcb4fb51 9f983d6ae8a586b0 1",
+      "table_check": "608c4e43b05b9168 7a600060d21d9571 1",
+      "split": "c3b258de59d2aff0 bbf79741d95b8210 1",
+      "roles": "7c206dd4120c52e4 2086b415672c0ba0 1",
+      "lists": "dce3d30120e34bc1 7421a6ec9b3b63a1 1",
+      "role_check": "a029fea5d884eeb3 a5cdb2d8189dca04 1",
+      "block_check": "2b7be0a88b799ba0 f214bf2be69cc46f 1",
+      "values": "f741225b8698d9b5 84c921b010ef63ad 1",
+      "issues_report": "08963505101fb9cd - 1",
+      "repeats_report": "4e8f547cdfc54cc1 - 1",
+      "tables_report": "ce4617b0574c19e8 - 1"
     }
   },
   "status": "done",
   "issues": {
-    "total": 2,
+    "total": 3,
     "by_code": {
       "core:table_review": {
         "severity": "info",
-        "count": 2,
+        "count": 1,
         "step": "block_check"
+      },
+      "core:table_total": {
+        "severity": "warning",
+        "count": 2,
+        "step": "table_check"
       }
     }
   },
@@ -61,22 +66,22 @@
     "lines": {
       "task": "ruled_lines",
       "version": "1",
-      "config_hash": "4f706b173995149c"
+      "config_hash": "8e98afcc6ccfb907"
     },
     "layout": {
       "task": "pdftable_finder",
       "version": "4",
-      "config_hash": "73a5da94cb815e43"
+      "config_hash": "340226968acbc351"
     },
     "tables": {
       "task": "pdftable_cells",
       "version": "4",
-      "config_hash": "351dc1f0d6ff199b"
+      "config_hash": "45d4351484c281d2"
     },
     "table_check": {
       "task": "ruled_table_check",
       "version": "1",
-      "config_hash": "49d9164e34fe06f1"
+      "config_hash": "77b024489bab893f"
     },
     "split": {
       "task": "section_splitter",
@@ -86,7 +91,7 @@
     "roles": {
       "task": "pattern_tagger",
       "version": "1",
-      "config_hash": "04e9370c8181fd97"
+      "config_hash": "3c315fc1ea804909"
     },
     "lists": {
       "task": "list_finder",
@@ -127,15 +132,21 @@
       "task": "pick",
       "version": "1",
       "config_hash": "9b85476aebb911e4"
+    },
+    "shapes": {
+      "task": "pdf_shapes",
+      "version": "1",
+      "config_hash": "36998248cd95227f"
     }
   },
   "output": {
     "path": "../../export/build_doc_/202309181444533023.pdf.govdoc.json.zst",
-    "sha256": "b11f0bdec90a310fc6e893013ff8ff8602d013d54ead6536ac342e739c37a3c3",
-    "size": 41018,
-    "revision": 19
+    "sha256": "f8d4a7afe5e80f2e13fc3425b2fc68a47574f4888d8cdc25e8bfa736d83df67a",
+    "size": 51839,
+    "revision": 31
   },
   "pages": 6,
   "image_pages": 0,
-  "fingerprint_applies": "4f093582ffd9ba6a"
+  "fingerprint_applies": "4f093582ffd9ba6a",
+  "fingerprint": "897cef2d34a62da7"
 }
